@@ -5,7 +5,7 @@ import 'package:weather_app/models/weather.dart';
 class WeatherService {
   // Replace with your OpenWeatherMap API key.
   // You can also move this into secure storage or environment config.
-  static const String _apiKey = '3f93b0a1c68d956f201ed388c8a5d720';
+  static const String _apiKey = '';
 
   static Future<Weather> getWeather(String city) async {
     final uri = Uri.https('api.openweathermap.org', '/data/2.5/weather', {
